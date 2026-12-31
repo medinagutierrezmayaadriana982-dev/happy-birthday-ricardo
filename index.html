@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Ricardo 💙</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+:root{--navy:#173c70;--blue:#4c8fd0;--sky:#dff2ff;--pale:#f6fbff;--lav:#e8eaff;--gold:#ffe4a1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--navy);font-family:'DM Sans',sans-serif;background:linear-gradient(145deg,#d7efff,#b9ddfa 48%,#e9eaff);min-height:100vh;overflow-x:hidden}
+button{font:inherit;cursor:pointer}.sky{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.cloud{position:absolute;width:180px;height:60px;border-radius:60px;background:#fff9;filter:blur(1px);animation:drift 28s linear infinite}.cloud:before,.cloud:after{content:"";position:absolute;background:inherit;border-radius:50%}.cloud:before{width:75px;height:75px;left:25px;top:-35px}.cloud:after{width:95px;height:95px;right:20px;top:-48px}
+.cloud.c1{top:14%;left:-220px}.cloud.c2{top:68%;left:-240px;animation-duration:38s;transform:scale(.7)}.cloud.c3{top:38%;left:-250px;animation-duration:32s;transform:scale(.5)}
+@keyframes drift{to{translate:120vw 0}}.twinkle{position:absolute;color:white;text-shadow:0 0 12px white;animation:twinkle 2s ease-in-out infinite alternate}@keyframes twinkle{to{opacity:.25;transform:scale(.6) rotate(20deg)}}
+.screen{position:relative;z-index:1;display:none;min-height:100vh;padding:28px 16px 55px;align-items:center;flex-direction:column}.screen.active{display:flex}
+.music{position:fixed;right:14px;top:14px;z-index:10;border:1px solid #fff;background:#ffffffd9;color:var(--navy);border-radius:30px;padding:10px 14px;box-shadow:0 8px 25px #285b8a20;font-size:12px;font-weight:700}
+.hero{width:min(900px,100%);margin:auto;text-align:center;position:relative;padding:40px 20px 48px}.eyebrow{font-size:11px;letter-spacing:4px;font-weight:700;color:#5385b5;text-transform:uppercase}
+h1{font-family:'Playfair Display',serif;font-size:clamp(45px,9vw,88px);line-height:.98;margin:12px 0;color:#1d4f88;text-shadow:0 3px 0 #fff9}
+.subtitle{font-size:clamp(15px,3vw,19px);color:#54779a;line-height:1.7;max-width:540px;margin:18px auto 24px}
+.age{display:inline-block;background:#fff9;border:1px solid #fff;border-radius:99px;padding:8px 18px;letter-spacing:4px;font-weight:700;font-size:12px;color:#3974ae}
+.date{margin:15px 0 25px;font-size:12px;letter-spacing:5px;color:#6b8db1;font-weight:700}
+.cta{border:0;border-radius:999px;padding:15px 27px;color:white;background:linear-gradient(120deg,#245c9b,#7bb7e8);box-shadow:0 12px 25px #245c9b35;font-weight:700;transition:.2s}.cta:hover{transform:translateY(-3px);box-shadow:0 16px 30px #245c9b44}
+.bear-wrap{width:min(310px,72vw);margin:0 auto 2px;position:relative;animation:bob 3.8s ease-in-out infinite;filter:drop-shadow(0 18px 16px #245c9b25)}
+@keyframes bob{50%{transform:translateY(-12px) rotate(1.5deg)}}
+.float{position:absolute;font-size:30px;animation:bob 4s ease-in-out infinite}.f1{left:10%;top:29%}.f2{right:11%;top:23%;animation-delay:-1s}.f3{right:15%;bottom:22%;animation-delay:-2s}
+.top{width:min(920px,100%);display:flex;align-items:center;justify-content:space-between;gap:12px;margin:28px auto 18px;color:#285d93;font-size:13px;font-weight:700}.meter{width:150px;height:9px;border-radius:10px;background:#fff9;overflow:hidden}.meter span{display:block;width:0;height:100%;background:linear-gradient(90deg,#4286c5,#9ed6fa);border-radius:10px;transition:width .3s}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(30px,6vw,45px);text-align:center;margin:5px 0;color:#1d4f88}.section-sub{text-align:center;color:#6383a4;margin:0 auto 22px;max-width:520px;line-height:1.6}
+.gifts{width:min(920px,100%);display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:8px auto}.gift{min-height:155px;border:1px solid #fff;background:linear-gradient(150deg,#ffffffd9,#e6f4ffed);border-radius:25px;box-shadow:0 12px 25px #285b8a18,inset 0 1px white;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;color:#245987;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}.gift:before{content:"";position:absolute;width:120px;height:120px;top:-70px;right:-50px;border-radius:50%;background:#fff9}.gift:hover{transform:translateY(-7px) rotate(-1.5deg);box-shadow:0 18px 30px #285b8a2c}.gift .num{font-size:12px;letter-spacing:2px;font-weight:700;opacity:.65}.gift .emoji{font-size:43px;filter:drop-shadow(0 5px 3px #1e528020);animation:giftfloat 3s ease-in-out infinite}.gift:nth-child(3n) .emoji{animation-delay:-1s}.gift:nth-child(4n) .emoji{animation-delay:-2s}@keyframes giftfloat{50%{transform:translateY(-5px) rotate(4deg)}}.gift strong{font-size:12px;letter-spacing:.3px}.gift.special{background:linear-gradient(145deg,#245b98,#79b6e6);color:#fff;box-shadow:0 14px 28px #245b9840}
+.panel{width:min(720px,100%);margin:auto;padding:clamp(25px,5vw,42px);border-radius:32px;border:1px solid #fff;background:linear-gradient(145deg,#fffffff2,#eff8fff0);box-shadow:0 22px 55px #285b8a2b;text-align:center;position:relative;animation:rise .45s ease}.panel:before{content:"";position:absolute;inset:9px;border:1px solid #9cc8ed55;border-radius:24px;pointer-events:none}@keyframes rise{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.art{font-size:75px;margin:4px 0 10px;filter:drop-shadow(0 8px 5px #245b9822);animation:bob 3.5s ease-in-out infinite}.panel h2{font-family:'Playfair Display',serif;font-size:clamp(29px,6vw,43px);color:#1d4f88;margin:8px 0 17px}.panel p{white-space:pre-line;line-height:1.9;color:#496987;text-align:left;font-size:16px}.panel .center{text-align:center}.buttons{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:24px}.ghost{border:1px solid #b6d6f0;background:#f4faff;color:#286294;border-radius:99px;padding:13px 20px;font-weight:700}
+.letter{font-family:'Playfair Display',serif;font-size:16px!important;line-height:2.05!important;text-align:left!important}.night{background:radial-gradient(ellipse at 50% 10%,#234c83,#102b52 70%);color:#fff}.night .panel{background:#ffffff13;border-color:#ffffff55}.night h2,.night p{color:#fff}.night .ghost{background:#ffffff20;color:white;border-color:#ffffff55}
+.confetti{position:fixed;z-index:20;top:-20px;pointer-events:none;animation:fall 2.6s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(650deg);opacity:0}}
+footer{margin:30px 0 0;color:#6083a5;font-size:11px;text-align:center}
+@media(max-width:620px){.gifts{grid-template-columns:repeat(2,1fr);gap:11px}.gift{min-height:135px}.top{font-size:11px}.meter{width:100px}.hero{padding-top:50px}.float{font-size:23px}}
+</style></head>
+<body>
+<div class="sky" id="sky"><div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div></div>
+<button class="music" id="music" onclick="toggleMusic()">♫ Música: apagada</button>
+<section class="screen active" id="home">
+ <div class="hero">
+  <span class="float f1">✦</span><span class="float f2">♡</span><span class="float f3">🎈</span>
+  <div class="eyebrow">A little universe made for you</div>
+  <div class="bear-wrap">
+   <svg viewBox="0 0 320 300" role="img" aria-label="Osito azul de cumpleaños">
+    <defs><linearGradient id="fur" x2="0" y2="1"><stop stop-color="#d9b995"/><stop offset="1" stop-color="#a77d5f"/></linearGradient><linearGradient id="belly" x2="0" y2="1"><stop stop-color="#fff0d9"/><stop offset="1" stop-color="#e8cda9"/></linearGradient></defs>
+    <ellipse cx="160" cy="276" rx="95" ry="13" fill="#5c8fbd" opacity=".2"/><circle cx="91" cy="67" r="39" fill="#a77d5f"/><circle cx="229" cy="67" r="39" fill="#a77d5f"/><circle cx="91" cy="67" r="21" fill="#e9c8a5"/><circle cx="229" cy="67" r="21" fill="#e9c8a5"/><ellipse cx="160" cy="173" rx="91" ry="99" fill="url(#fur)"/><ellipse cx="160" cy="192" rx="54" ry="64" fill="url(#belly)"/><circle cx="160" cy="104" r="82" fill="url(#fur)"/><ellipse cx="160" cy="127" rx="48" ry="36" fill="url(#belly)"/><ellipse cx="132" cy="105" rx="7" ry="9" fill="#352c2a"/><ellipse cx="188" cy="105" rx="7" ry="9" fill="#352c2a"/><ellipse cx="160" cy="123" rx="11" ry="8" fill="#513a34"/><path d="M160 131 Q151 145 140 135 M160 131 Q169 145 180 135" fill="none" stroke="#513a34" stroke-width="3" stroke-linecap="round"/><ellipse cx="112" cy="177" rx="34" ry="48" fill="#b88d6b" transform="rotate(28 112 177)"/><ellipse cx="208" cy="177" rx="34" ry="48" fill="#b88d6b" transform="rotate(-28 208 177)"/><path d="M160 42 L176 64 L160 86 L144 64Z" fill="#4b91ce"/><circle cx="160" cy="64" r="9" fill="#a9d8ff"/><path d="M137 158 Q160 145 183 158 L179 184 Q160 199 141 184Z" fill="#4c8fd0"/><path d="M160 153V190" stroke="#d8efff" stroke-width="3"/><circle cx="116" cy="120" r="8" fill="#e99d91" opacity=".7"/><circle cx="204" cy="120" r="8" fill="#e99d91" opacity=".7"/></svg>
+  </div>
+  <div class="age">17 YEARS OLD</div>
+  <h1>Happy Birthday,<br>Ricardo <span style="color:#6da8dc">♡</span></h1>
+  <div class="date">31 · 12 · 2026</div>
+  <p class="subtitle">Un pequeño universo preparado para celebrar tu día. Hay veinte regalitos esperando a que los descubras.</p>
+  <button class="cta" onclick="show('gifts');confetti()">Abrir mi regalo ✨</button>
+ </div>
+</section>
+<section class="screen" id="gifts">
+ <div class="top"><span id="counter">Sorpresas descubiertas: 0/20</span><div class="meter"><span id="bar"></span></div></div>
+ <h2 class="section-title">Tu universo de sorpresas</h2><p class="section-sub">Cada regalo guarda unas palabras, un deseo o un pequeño recuerdo. Elige el que quieras abrir. 💙</p>
+ <div class="gifts" id="giftGrid"></div><footer>Hecho con cariño, especialmente para este día ✦</footer>
+</section>
+<section class="screen" id="detail"><div class="panel" id="panel"></div></section>
+<section class="screen night" id="ending"><div class="panel"><div class="art">🌙✨🧸</div><h2>Y así termina este pequeño universo…</h2><p class="center">Que tus 17 estén llenos de momentos que te hagan sonreír, sueños que te hagan avanzar y personas que celebren verte crecer.</p><p class="center letter">Feliz cumpleaños, Ricardo. 💙</p><div class="buttons"><button class="ghost" onclick="show('gifts')">Volver a los regalos</button></div></div></section>
+<script>
+const surprises=[
+["Llegó tu día","🎂","Hoy el calendario tiene una razón especial para sonreír: es tu cumpleaños. Que este nuevo año te regale momentos bonitos, aprendizajes y muchas razones para sentirte orgulloso de ti."],
+["Una cosita para ti","🎁","No es un regalo que puedas guardar en una caja. Es un pequeño espacio hecho para recordarte que tu día merece ser celebrado de una manera especial."],
+["El osito mensajero","🧸","Este osito tiene una misión: entregarte un abrazo convertido en palabras y recordarte que nunca te falten ternura, tranquilidad y motivos para sonreír."],
+["Algo que admiro de ti","⭐","Admiro esa forma tuya de tener tus propias ideas y de seguir adelante con lo que te importa. Ojalá nunca pierdas esa chispa que te hace ser tú."],
+["Prohibido estar serio","🎈","Hoy tienes permiso oficial para reírte por cualquier tontería, comer algo rico, jugar, escuchar música y disfrutar. ¡Es tu día!"],
+["Un pequeño recuerdo","💌","Hay momentos sencillos que se quedan guardados sin hacer ruido. A veces una conversación, una risa o una pequeña coincidencia pueden volverse un recuerdo bonito."],
+["Tus sueños también importan","🌠","Ojalá este año te acerque a eso que tanto quieres conseguir. No te apures por tener todo resuelto: sigue aprendiendo, intentando y creyendo en tus capacidades."],
+["Zona futbolera","⚽","Que nunca te falten partidos emocionantes, buenos amigos, jugadas increíbles y esa alegría de disfrutar lo que te gusta."],
+["Un heladito para ti","🍦","Pausa obligatoria para disfrutar algo dulce. Que la vida también te regale días ligeros, fresquitos y felices, como tu helado favorito."],
+["¿Cuánto sabes de ti?","🧩","Mini reto: ¿qué color acompaña este pequeño universo?","quiz"],
+["Un mensaje especial","💙","Espero que este nuevo capítulo te encuentre con ilusión, con ganas de descubrir cosas nuevas y con muchas oportunidades para demostrar todo lo que puedes lograr."],
+["Un regalo invisible","✨","Te regalo un deseo: que tengas calma cuando la necesites, valentía cuando algo parezca difícil y alegría para disfrutar hasta las pequeñas victorias."],
+["Una estrella para ti","🌟","Si pudieras pedir un deseo esta noche, ojalá fuera uno que te haga feliz de verdad. Que el cielo te recuerde que siempre hay algo bonito por venir."],
+["17 deseos para tus 17","🎉","Que tengas salud, risas, aventuras, amistades sinceras, nuevos aprendizajes, metas cumplidas, música, juegos, tranquilidad, sorpresas, viajes, inspiración, confianza, paciencia, cariño, oportunidades y muchísimos días felices."],
+["Nunca dejes de soñar","☁️","No dejes que un día difícil te haga olvidar todo lo que eres capaz de construir. Tus sueños merecen tiempo, esfuerzo y una oportunidad."],
+["Antes del último regalo…","🪄","Respira, sonríe y mira cuánto has avanzado. Este es solo el comienzo de una nueva vuelta al sol."],
+["Una carta para Ricardo","✉️","Hay cosas que a veces cuesta decir en voz alta, así que quise dejarlas aquí, en un rinconcito de este día. Espero que la vida te trate bonito, que encuentres motivos para sonreír incluso en los días normales y que nunca dudes de lo valioso que es seguir siendo tú.","letter"],
+["Sopla tus 17 velitas","🕯️","Cierra los ojos un instante, piensa en un deseo y prepárate para comenzar un año nuevo lleno de posibilidades.","cake"],
+["Nunca dejes de jugar con el corazón","🏐","Que el voleibol siga regalándote emoción, amistades, retos y momentos inolvidables. Disfruta cada partido, aprende de cada jugada y nunca pierdas las ganas de jugar."],
+["Cosas que todavía quisiera vivir contigo","🌌","Una tarde de risas sin mirar la hora, una canción que se vuelva recuerdo, una conversación de esas que se alargan y momentos sencillos que algún día podamos recordar con cariño."],
+["Un cielo sobre mi piel","🌠","Dicen que el cielo está lleno de estrellas, pero el mío decidió quedarse sobre mi piel en forma de pequeñas pecas. Y aunque no todas las estrellas tienen nombre, me gusta pensar que cada una guarda una historia. Quizás algún día, al mirarlas, recuerdes que detrás de ellas hay una niña que encontró algo extraordinariamente bonito al coincidir contigo: tus ojos, tu sonrisa y esa manera tan tuya de hacer especiales los momentos más sencillos. Con cariño, de la niña que lleva un pedacito de cielo en la piel y que encontró en ti una de sus constelaciones favoritas."]
+];
+let opened=new Set(),current=0,audio=null,playing=false;
+const icons=["🎁","🧸","💌","🎀","🎈","⭐","🌙","🪄","🍬","💙","🌟","🎂","🧁","☁️","✨","✉️","🕯️","🏐","🎀","🌠","✨"];
+function show(id){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
+function render(){let g=document.getElementById('giftGrid');g.innerHTML='';surprises.forEach((s,i)=>{let b=document.createElement('button');b.className='gift'+([15,16,17,19].includes(i)?' special':'');b.innerHTML=`<span class="num">REGALO ${String(i+1).padStart(2,'0')}</span><span class="emoji">${icons[i]}</span><strong>${s[0]}</strong>`;b.onclick=()=>openGift(i);g.appendChild(b)});update()}
+function update(){document.getElementById('counter').textContent=`Sorpresas descubiertas: ${opened.size}/${surprises.length}`;document.getElementById('bar').style.width=(opened.size/surprises.length*100)+'%'}
+function openGift(i){current=i;opened.add(i);update();let s=surprises[i],panel=document.getElementById('panel');let extra='';if(s[3]==='quiz')extra=`<div class="quiz"><button onclick="quiz(this,false)">💙 Azul</button><button onclick="quiz(this,true)">💚 Verde</button><button onclick="quiz(this,false)">💛 Amarillo</button><p id="quizMsg" class="center"></p></div>`;if(s[3]==='cake')extra=`<div class="art">🎂</div><button class="cta" onclick="blow(this)">Soplar las velitas ✨</button><p id="cakeMsg" class="center"></p>`;let letter=s[3]==='letter';panel.innerHTML=`<div class="art">${s[1]}</div><h2>${s[0]}</h2><p class="${letter?'letter':''}">${s[2]}</p>${extra}<div class="buttons"><button class="ghost" onclick="show('gifts')">← Volver a los regalos</button><button class="cta" onclick="nextGift()">Siguiente sorpresa →</button></div>`;show('detail');confetti()}
+function quiz(btn,correct){let m=document.getElementById('quizMsg');m.textContent=correct?'¡Casi! El color de este universo es azul. 💙':'Pista: mira a tu alrededor…';}
+function blow(btn){btn.textContent='¡Deseo enviado al universo! ✨';document.getElementById('cakeMsg').textContent='Que este deseo encuentre su camino. ¡Feliz cumpleaños!';confetti()}
+function nextGift(){if(current<surprises.length-1)openGift(current+1);else show('ending')}
+function confetti(){let chars=['✦','✧','♡','💙','✨','🎉'];for(let i=0;i<32;i++){let e=document.createElement('span');e.className='confetti';e.textContent=chars[Math.floor(Math.random()*chars.length)];e.style.left=Math.random()*100+'vw';e.style.animationDelay=Math.random()*.7+'s';e.style.fontSize=(12+Math.random()*18)+'px';document.body.appendChild(e);setTimeout(()=>e.remove(),3300)}}
+function toggleMusic(){if(!audio){let C=window.AudioContext||window.webkitAudioContext;if(!C){alert('Tu navegador no permite reproducir esta melodía.');return}audio=new C()}if(playing){audio.suspend();playing=false;document.getElementById('music').textContent='♫ Música: apagada';return}audio.resume();playing=true;document.getElementById('music').textContent='♫ Música: encendida';let notes=[392,494,587,494,440,523,659,523];let t=audio.currentTime;notes.forEach((n,i)=>{let o=audio.createOscillator(),gain=audio.createGain();o.type='sine';o.frequency.value=n;gain.gain.setValueAtTime(.0001,t+i*.48);gain.gain.exponentialRampToValueAtTime(.045,t+i*.48+.08);gain.gain.exponentialRampToValueAtTime(.0001,t+i*.48+.42);o.connect(gain);gain.connect(audio.destination);o.start(t+i*.48);o.stop(t+i*.48+.45)});setTimeout(()=>{if(playing){playing=false;document.getElementById('music').textContent='♫ Música: apagada';audio.suspend()}},4000)}
+function stars(){let sky=document.getElementById('sky');for(let i=0;i<32;i++){let s=document.createElement('span');s.className='twinkle';s.textContent=i%3?'✦':'✧';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.fontSize=(8+Math.random()*13)+'px';s.style.animationDelay=Math.random()*3+'s';sky.appendChild(s)}}stars();render();
+</script></body></html>
